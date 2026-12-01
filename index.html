@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clara Natalitha Tria Utami | Portfolio</title>
+  <meta name="description" content="Portfolio of Clara Natalitha Tria Utami: English Language Education graduate and creative content writer.">
+  <style>
+    :root {
+      --bg: #fdfaf6;
+      --card: #ffffff;
+      --text: #2b2b2b;
+      --muted: #6b6b6b;
+      --accent: #c2577a;
+      --accent-soft: #f7e3ea;
+      --line: #eadfd6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Navigation */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(253, 250, 246, 0.95);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 20px;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 22px;
+      font-size: 0.95rem;
+    }
+    nav a { color: var(--text); font-weight: 500; }
+    nav a:hover { color: var(--accent); text-decoration: none; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 56px 0 8px; }
+    h2 {
+      font-size: 1.5rem; margin-bottom: 22px;
+      padding-bottom: 8px; border-bottom: 2px solid var(--accent-soft);
+    }
+
+    /* Hero */
+    .hero { text-align: center; padding: 72px 0 40px; }
+    .photo {
+      width: 140px; height: 140px; border-radius: 50%;
+      margin: 0 auto 20px; display: block; object-fit: cover;
+      background: var(--accent-soft); color: var(--accent);
+      font-size: 3rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .hero h1 { font-size: 2.3rem; line-height: 1.2; }
+    .hero .role { color: var(--accent); font-weight: 600; margin: 8px 0 14px; }
+    .hero p.tagline { color: var(--muted); max-width: 600px; margin: 0 auto 24px; }
+    .btn {
+      display: inline-block; padding: 10px 22px; border-radius: 999px;
+      background: var(--accent); color: #fff; font-weight: 600; margin: 4px;
+    }
+    .btn:hover { text-decoration: none; opacity: 0.9; }
+    .btn.outline { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+
+    /* Cards */
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 22px 24px; margin-bottom: 18px;
+    }
+    .card h3 { font-size: 1.1rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
+    .card ul { padding-left: 20px; }
+    .card li { margin-bottom: 6px; }
+
+    /* Highlights */
+    .stats { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; }
+    .stat {
+      flex: 1 1 160px; background: var(--accent-soft);
+      border-radius: 14px; padding: 16px; text-align: center;
+    }
+    .stat strong { display: block; font-size: 1.6rem; color: var(--accent); }
+    .stat span { font-size: 0.88rem; color: var(--muted); }
+
+    /* Skills */
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tag {
+      background: var(--accent-soft); color: #7a2f4a;
+      padding: 6px 14px; border-radius: 999px; font-size: 0.9rem;
+    }
+    .skill-title { font-weight: 600; margin-bottom: 8px; }
+
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.85rem;
+      padding: 40px 20px; margin-top: 40px; border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 520px) {
+      .hero h1 { font-size: 1.8rem; }
+      nav { gap: 14px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#involvement">Involvement</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero container">
+    <!-- To use your real photo: save it as photo.jpg next to this file, then
+         replace the <div> below with: <img class="photo" src="photo.jpg" alt="Clara"> -->
+    <div class="photo">C</div>
+    <h1>Clara Natalitha Tria Utami</h1>
+    <p class="role">English Language Education Graduate &bull; Creative Content Writer</p>
+    <p class="tagline">
+      Passionate about creating innovative solutions and engaging media that improve
+      communication and interaction, in education and beyond.
+    </p>
+    <a class="btn" href="#contact">Get in touch</a>
+    <a class="btn outline" href="#experience">See my work</a>
+  </header>
+
+  <main class="container">
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I graduated from the English Language Education Study Program at Sanata Dharma University
+        with a GPA of 3.65 out of 4.00. I have a passion for creating innovative solutions and
+        enhancing user experiences through engaging and effective media. I am particularly interested
+        in using technology to improve communication and interaction, whether in education or other fields.
+        My enthusiasm for social relations helps me build strong connections in different professional
+        settings and contribute to collaborative, productive teams.
+      </p>
+    </section>
+
+    <section id="experience">
+      <h2>Work Experience</h2>
+
+      <div class="stats">
+        <div class="stat"><strong>600+</strong><span>property briefs written</span></div>
+        <div class="stat"><strong>1,000+</strong><span>properties researched</span></div>
+        <div class="stat"><strong>500</strong><span>captions created</span></div>
+      </div>
+
+      <div class="card">
+        <h3>English Creative Content Writer (Intern) &mdash; Studycle</h3>
+        <p class="meta">Sleman, D.I. Yogyakarta &bull; Feb 2024 &ndash; Jun 2024</p>
+        <ul>
+          <li>Wrote over 600 briefs giving a comprehensive overview of more than 1,000 properties in Singapore through extensive online research.</li>
+          <li>Created around 500 captions and shifted from American to British English to match the language used by Singaporeans. Worked to tight deadlines, with batches of up to 1,000 captions, while keeping quality high.</li>
+          <li>Proofread and refined other writers' work so the final products met client standards, and handled client feedback to finalize captions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Sanata Dharma University</h3>
+        <p class="meta">Sleman, D.I. Yogyakarta</p>
+        <p>Bachelor of English Language Education, Faculty of Teachers Training and Education.</p>
+        <p><strong>GPA: 3.65 / 4.00</strong></p>
+      </div>
+    </section>
+
+    <section id="involvement">
+      <h2>Organization &amp; Voluntary Experience</h2>
+
+      <div class="card">
+        <h3>Ticketing &amp; Coordinator of Usher &mdash; Play Performance "MOTHS" 2023</h3>
+        <p class="meta">English Education &bull; Aug 2023 &ndash; Dec 2023</p>
+        <ul>
+          <li>Verified admission tickets and ID, and collected pre-order registration data while confirming payments.</li>
+          <li>Kept the lobby and facilities organized and enforced event safety rules.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Coordinator of Registration Division &mdash; Breaktime</h3>
+        <p class="meta">Sept 2022 &ndash; Oct 2022</p>
+        <ul>
+          <li>Processed participant data carefully and managed registration for a safer, smoother event.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Chairperson &mdash; Voluntary Teaching</h3>
+        <p class="meta">Feb 2022 &ndash; May 2022</p>
+        <ul>
+          <li>Directed and supervised the whole event and guided each committee's performance.</li>
+          <li>Planned the event concept and helped the treasurer and secretary compile the administration report.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Member of Public Relations &mdash; Progressive English Society</h3>
+        <p class="meta">Dec 2021 &ndash; Dec 2022</p>
+        <ul>
+          <li>Connected internal and external parties and represented the organization in collaborations.</li>
+          <li>Managed social media to share information.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <p class="skill-title">Computer Skills</p>
+      <div class="tags">
+        <span class="tag">Microsoft Office</span>
+        <span class="tag">Spreadsheet</span>
+        <span class="tag">Learning Management System</span>
+        <span class="tag">Moodle</span>
+        <span class="tag">Notion</span>
+        <span class="tag">Slack</span>
+        <span class="tag">Monday.com</span>
+      </div>
+
+      <p class="skill-title">Soft Skills</p>
+      <div class="tags">
+        <span class="tag">Cross-Cultural Communication</span>
+        <span class="tag">Critical Thinking</span>
+        <span class="tag">Teaching English as a Foreign Language</span>
+        <span class="tag">Creative Writing</span>
+      </div>
+
+      <p class="skill-title">Languages</p>
+      <div class="tags">
+        <span class="tag">Indonesian (native)</span>
+        <span class="tag">English (fluent)</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Based in Mlati, Sleman, Yogyakarta. I would love to hear from you.</p>
+        <p style="margin-top:12px">
+          <a class="btn" href="mailto:natalithaclara23@gmail.com">Email me</a>
+          <a class="btn outline" href="https://www.linkedin.com/in/clara-natalitha" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Clara Natalitha Tria Utami
+  </footer>
+
+</body>
+</html>
